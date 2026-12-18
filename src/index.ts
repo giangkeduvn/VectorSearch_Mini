@@ -7,7 +7,7 @@ export interface ServiceConfig {
 export function createConfig(overrides: Partial<ServiceConfig> = {}): ServiceConfig {
   return {
     name: overrides.name ?? 'VectorSearch_Mini',
-    maxRetries: overrides.maxRetries ?? 2,
-    revision: overrides.revision ?? 48,
+    maxRetries: overrides.maxRetries ?? 3,
+    revision: overrides.revision ?? 49,
   };
 }
